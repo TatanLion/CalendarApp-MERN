@@ -1,0 +1,119 @@
+/* Professional background for login page */
+.login-bg {
+    min-height: 100vh;
+    width: 100vw;
+    background: linear-gradient(135deg, #e0e7ff 0%, #f8fafc 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+/* Utility background for the login page */
+.login-bg-gradient {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0e7ff 0%, #f8fafc 100%);
+}
+
+.d-flex {
+    display: flex !important;
+}
+.align-items-center {
+    align-items: center !important;
+}
+.justify-content-center {
+    justify-content: center !important;
+}
+.min-vh-100 {
+    min-height: 100vh !important;
+}
+.fw-bold {
+    font-weight: bold !important;
+}
+.mb-3 {
+    margin-bottom: 1rem !important;
+}
+.mb-4 {
+    margin-bottom: 1.5rem !important;
+}
+.mb-md-0 {
+    margin-bottom: 0 !important;
+}
+.w-100 {
+    width: 100% !important;
+}
+
+.h-100 {
+    height: 100% !important;
+}
+
+.gap-2 {
+    gap: 0.5rem !important;
+}
+
+.login-container{
+    margin-top: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.login-form-1{
+    border-radius: 5px;
+    box-shadow: 0 5px 8px 0 rgba(0, 0, 0, 0.2), 0 9px 26px 0 rgba(0, 0, 0, 0.19);
+    padding: 5%;
+}
+.login-form-1 h3{
+    text-align: center;
+    color: #333;
+}
+.login-form-2{
+    border-radius: 5px;
+    box-shadow: 0 5px 8px 0 rgba(0, 0, 0, 0.2), 0 9px 26px 0 rgba(0, 0, 0, 0.19);
+    padding: 5%;
+    background: #0062cc;
+}
+.login-form-2 h3{
+    text-align: center;
+    color: #fff;
+}
+.login-container form{
+    padding: 10%;
+}
+.btnSubmit {
+    border-radius: 1rem;
+    padding: 1.5%;
+    border: none;
+    cursor: pointer;
+    margin: 0px 10px;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+.login-form-1 .btnSubmit {
+    color: #fff;
+    background-color: #0062cc;
+    box-shadow: 0 2px 8px 0 rgba(0, 98, 204, 0.08);
+}
+.login-form-1 .btnSubmit:hover {
+    background-color: #004a99;
+}
+.login-form-2 .btnSubmit {
+    background-color: #fff;
+    color: #0062cc;
+    box-shadow: 0 2px 8px 0 rgba(0, 98, 204, 0.08);
+}
+.login-form-2 .btnSubmit:hover {
+    background-color: #e0e7ff;
+    color: #004a99;
+}
+.login-form-2 .ForgetPwd{
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+}
+.login-form-1 .ForgetPwd{
+    color: #0062cc;
+    font-weight: 600;
+    text-decoration: none;
+}
